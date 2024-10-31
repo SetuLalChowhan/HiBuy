@@ -4,8 +4,8 @@
   "description": "This is A Standard Ecommerce Website ",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon api/server.js",
-    "start": " node api/server.js"
+    "dev": "node init && nodemon api/server.js",
+    "start": "node init &&  node api/server.js"
   },
   "author": "setu",
   "license": "ISC",
